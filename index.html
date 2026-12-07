@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="windows-1252">
+    <meta charset="UTF-8">
     <title>AV Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
     <style>
         body {
             margin: 0;
@@ -16,9 +17,12 @@
             padding-top: 80px; /* Adjust this value to control the vertical position */
         }
         img {
-            max-width: 500px; /* Restrict image width */
-            height: auto; /* Maintain aspect ratio */
-            margin-top: 20px; /* Add spacing between the text and the image */
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin-top: 20px;
+            display: block;
+            object-fit: contain;
         }
         #timezone * {
             text-decoration: none;
